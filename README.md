@@ -1,6 +1,6 @@
-# 2526-sysex-ek2-test2
-
-Assignment acceptance broker. Star this repo to accept the assignment.
+# Assignment acceptance broker
 
 > This is an automated repository managed by PXL Classroom.
-> Accept here: https://pxl-digital-application-samples.github.io/pxl-classroom/PXL-Systems-Expert/a/2526-sysex-ek2-test2
+
+Acceptance happens through your invitation link, which your lecturer
+distributes. Opening an issue here by hand does nothing.
